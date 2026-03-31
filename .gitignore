@@ -1,0 +1,5 @@
+data/raw/
+data/processed/interaction_matrix.csv
+data/processed/user_item_matrix.csv
+models/*.pkl
+*.pkl
